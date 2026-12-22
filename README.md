@@ -12,7 +12,9 @@
 
 ---
 
-I'm interested in building interactive systems and understanding the technology behind them — from rendering pipelines and game mechanics to AI-powered tools.
+Computer Science Engineer with a strong interest in **Game Development, Computer Graphics, Rendering and XR Technologies**.
+
+Particularly interested in software engineering, real-time graphics, interactive systems and the technical challenges behind video game development.
 
 ## Selected Projects
 
