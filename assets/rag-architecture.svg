@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#202b45"/></linearGradient><linearGradient id="a" x2="1" y2="1"><stop stop-color="#61d6c3"/><stop offset="1" stop-color="#4295d8"/></linearGradient></defs>
+<rect width="1200" height="650" rx="28" fill="url(#bg)"/>
+<text x="70" y="90" fill="#f3f6fb" font-family="Arial,sans-serif" font-size="38" font-weight="700">RAG AGAINST THE MACHINE</text>
+<text x="70" y="135" fill="#aab8cb" font-family="Arial,sans-serif" font-size="22">Source-aware retrieval · BM25 · Qwen3</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="65" y="250" width="210" height="150" rx="18" fill="#273750" stroke="#6884a5" stroke-width="2"/><text x="170" y="310" fill="#fff" font-size="25" font-weight="700">vLLM source</text><text x="170" y="350" fill="#b9c9dc" font-size="19">Python / Markdown</text>
+<rect x="350" y="250" width="210" height="150" rx="18" fill="#273750" stroke="#6884a5" stroke-width="2"/><text x="455" y="310" fill="#fff" font-size="25" font-weight="700">Chunking</text><text x="455" y="350" fill="#b9c9dc" font-size="19">Source offsets</text>
+<rect x="635" y="250" width="210" height="150" rx="18" fill="#203d4b" stroke="#61d6c3" stroke-width="2"/><text x="740" y="310" fill="#fff" font-size="25" font-weight="700">BM25</text><text x="740" y="350" fill="#b9e8e1" font-size="19">Top-k retrieval</text>
+<rect x="920" y="250" width="210" height="150" rx="18" fill="#273750" stroke="#6884a5" stroke-width="2"/><text x="1025" y="310" fill="#fff" font-size="25" font-weight="700">Qwen3</text><text x="1025" y="350" fill="#b9c9dc" font-size="19">Grounded answer</text>
+</g>
+<g stroke="url(#a)" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M280 325h58m-15 -15 15 15 -15 15"/><path d="M565 325h58m-15 -15 15 15 -15 15"/><path d="M850 325h58m-15 -15 15 15 -15 15"/></g>
+<text x="600" y="520" text-anchor="middle" fill="#d3deec" font-family="Arial,sans-serif" font-size="24">Retrieval evaluation with source-file and character-range overlap</text>
+</svg>

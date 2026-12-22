@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11172a"/><stop offset="1" stop-color="#31295b"/></linearGradient><linearGradient id="glow" x2="1" y2="1"><stop stop-color="#8de5d1"/><stop offset="1" stop-color="#8d8cff"/></linearGradient></defs>
+<rect width="1200" height="650" rx="28" fill="url(#bg)"/>
+<text x="70" y="90" fill="#f6f5ff" font-family="Arial,sans-serif" font-size="38" font-weight="700">XR INTERACTION PROTOTYPE</text>
+<text x="70" y="135" fill="#c0bddb" font-family="Arial,sans-serif" font-size="22">Spatial menus · Dynamic controls · Meta Quest</text>
+<path d="M600 180v350M420 355h360" stroke="#7470a7" stroke-width="2" stroke-dasharray="8 12" opacity=".8"/>
+<g fill="#242b4c" stroke="url(#glow)" stroke-width="4">
+<rect x="115" y="230" width="290" height="220" rx="22"/><rect x="455" y="190" width="290" height="260" rx="22"/><rect x="795" y="230" width="290" height="220" rx="22"/>
+</g>
+<g fill="#eef2ff" font-family="Arial,sans-serif" text-anchor="middle"><text x="260" y="280" font-size="25" font-weight="700">MENU PANEL</text><text x="600" y="240" font-size="25" font-weight="700">DYNAMIC UI</text><text x="940" y="280" font-size="25" font-weight="700">REMOTE INPUT</text></g>
+<g fill="url(#glow)"><rect x="165" y="315" width="190" height="28" rx="14"/><rect x="165" y="365" width="190" height="28" rx="14"/><rect x="505" y="290" width="190" height="38" rx="19"/><rect x="505" y="350" width="190" height="38" rx="19"/><rect x="845" y="315" width="190" height="28" rx="14"/><rect x="845" y="365" width="190" height="28" rx="14"/></g>
+<g fill="#b9c7e9" font-family="Arial,sans-serif" font-size="20" text-anchor="middle"><text x="600" y="535">Illustrative view of the spatial interaction concept</text></g>
+</svg>
